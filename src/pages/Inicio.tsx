@@ -4,6 +4,7 @@ import { Hero } from '../components/Hero';
 import { Proceso } from '../components/Proceso';
 import { Proyectos } from '../components/Proyectos';
 import { Servicios } from '../components/Servicios';
+import { Cotizador } from '../components/Cotizador';
 import { SobreMi } from '../components/SobreMi';
 import { Seo } from '../components/Seo';
 import { contacto } from '../data/contacto';
@@ -34,6 +35,7 @@ export function Inicio() {
       <Cinta />
       <Proyectos />
       <Servicios />
+      <Cotizador />
       <Proceso />
       <SobreMi />
       <Contacto />

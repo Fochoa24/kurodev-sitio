@@ -5,7 +5,7 @@ import { traducir, useIdioma } from '../lib/idioma';
 import { TarjetaPaquete } from './TarjetaPaquete';
 
 export function Servicios() {
-  const { idioma, t: tt } = useIdioma();
+  const { idioma, t: tt, r } = useIdioma();
   const t = tt.servicios;
   return (
     <section className="seccion" id="servicios" aria-labelledby="titulo-servicios">
@@ -59,6 +59,9 @@ export function Servicios() {
         </div>
 
         <p className="nota">{t.pagoNota}</p>
+        <a className="servicios__ir-cotizar" href={r('/#cotizar')}>
+          {t.irCotizar}
+        </a>
       </div>
     </section>
   );

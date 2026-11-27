@@ -77,3 +77,23 @@ describe('SSR en inglés', () => {
     expect(head).toContain('hreflang="en" href="https://kurodev-seven.vercel.app/en"');
   });
 });
+
+test('cotizador: arma el mensaje y cada pregunta tiene las mismas opciones en inglés', async () => {
+  const { lineasCotizacion } = await import('../components/Cotizador');
+  const { textos } = await import('../data/textos');
+  const es = textos.es.cotizar;
+  expect(lineasCotizacion(es, '  Clemont ', [[0], [0, 1], [], [2]])).toEqual([
+    'Hola, quiero cotizar una página para mi negocio (Clemont).',
+    'Rubro: Cafetería o restaurante',
+    'Necesito: Carta digital, Pedidos por WhatsApp',
+    'Para cuándo: Sin apuro',
+  ]);
+  expect(lineasCotizacion(es, '', [[], [], [], []])).toEqual(['Hola, quiero cotizar una página para mi negocio.']);
+  textos.en.cotizar.pasos.forEach((p, i) => {
+    expect(p.opciones).toHaveLength(es.pasos[i].opciones.length);
+    expect(p.varios).toBe(es.pasos[i].varios);
+  });
+  const { html } = render('/en');
+  expect(html).toContain('Build your quote');
+  expect(html).toContain('href="/en#cotizar"');
+});

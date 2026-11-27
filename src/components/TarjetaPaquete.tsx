@@ -4,9 +4,9 @@ import { linkWhatsApp } from '../lib/whatsapp';
 import { useIdioma } from '../lib/idioma';
 
 export function TarjetaPaquete({ paquete }: { paquete: Paquete }) {
-  const { idioma, t: tt } = useIdioma();
+  const { idioma, t: tt, r } = useIdioma();
+  const aMedida = paquete.precio === null;
   const t = tt.servicios;
-  const mensaje = paquete.precio === null ? t.mensajeCotizar : t.mensajePaquete(paquete.nombre);
 
   return (
     <article className={`tarjeta-paquete${paquete.destacado ? ' tarjeta-paquete--destacado' : ''}`}>
@@ -35,11 +35,12 @@ export function TarjetaPaquete({ paquete }: { paquete: Paquete }) {
       )}
       <a
         className={`boton boton--chico ${paquete.destacado ? 'boton--lima' : 'boton--borde'}`}
-        href={linkWhatsApp(mensaje)}
-        target="_blank"
-        rel="noopener"
+        // "A medida" lleva al cotizador; el resto, directo a WhatsApp.
+        href={aMedida ? r('/#cotizar') : linkWhatsApp(t.mensajePaquete(paquete.nombre))}
+        target={aMedida ? undefined : '_blank'}
+        rel={aMedida ? undefined : 'noopener'}
       >
-        {paquete.precio === null ? t.cotizar : t.loQuiero}
+        {aMedida ? t.cotizar : t.loQuiero}
       </a>
     </article>
   );

@@ -9,6 +9,8 @@ const SELECTOR = [
   '.franja-fundador',
   '.tarjeta-paquete',
   '.plan',
+  '.cotizador__paso',
+  '.cotizador__resumen',
   '.proceso__paso',
   '.diferenciador',
   '.sobre__texto',

@@ -62,7 +62,9 @@ const es = {
   servicios: {
     etiqueta: 'Servicios',
     titulo: 'Elige cómo partir',
-    bajada: 'Paquetes cerrados, con precio claro. Todos incluyen 3 meses del plan Básico.',
+    bajada:
+      'Precios de referencia para que sepas por dónde partir. Cada proyecto se cotiza según lo que necesita tu negocio, y todos incluyen 3 meses del plan Básico.',
+    irCotizar: '¿No sabes cuál elegir? Arma tu cotización ↓',
     fundador: 'Cupo fundador',
     fundadorTexto: 'Precio especial para mis 3 primeros clientes.',
     planMensual: 'Plan mensual',
@@ -76,8 +78,25 @@ const es = {
     plazo: 'Plazo: ',
     cotizar: 'Cotizar',
     loQuiero: 'Lo quiero',
-    mensajeCotizar: 'Hola, quiero cotizar una solución a medida para mi negocio',
     mensajePaquete: (n: string) => `Hola, me interesa el paquete ${n}`,
+  },
+  cotizar: {
+    etiqueta: 'Cotiza',
+    titulo: 'Arma tu cotización',
+    bajada:
+      'Responde cuatro preguntas y tu mensaje queda listo para WhatsApp. Te respondo con un precio según lo que necesitas.',
+    nombre: 'Nombre de tu negocio (opcional)',
+    pasos: [
+      { titulo: '¿Qué negocio tienes?', etiqueta: 'Rubro', varios: false, opciones: ['Cafetería o restaurante', 'Tienda', 'Belleza o estética', 'Servicios profesionales', 'Otro'] },
+      { titulo: '¿Qué necesitas?', etiqueta: 'Necesito', varios: true, opciones: ['Carta digital', 'Pedidos por WhatsApp', 'Reservas o agenda', 'Tienda online', 'Mostrar mis servicios', 'Aún no lo sé'] },
+      { titulo: '¿Qué tienes hoy?', etiqueta: 'Tengo', varios: true, opciones: ['Instagram', 'Logo', 'Fotos', 'Dominio propio', 'Nada todavía'] },
+      { titulo: '¿Para cuándo?', etiqueta: 'Para cuándo', varios: false, opciones: ['Lo antes posible', 'Este mes', 'Sin apuro'] },
+    ],
+    varios: 'Puedes elegir varias',
+    resumen: 'Tu mensaje',
+    progreso: (n: number, total: number) => `${n} de ${total} respondidas`,
+    saludo: (nombre: string) => `Hola, quiero cotizar una página para mi negocio${nombre ? ` (${nombre})` : ''}.`,
+    enviar: 'Enviar por WhatsApp',
   },
   proceso: {
     etiqueta: 'Cómo trabajo',
@@ -180,7 +199,9 @@ const en: typeof es = {
   servicios: {
     etiqueta: 'Services',
     titulo: 'Choose how to start',
-    bajada: 'Fixed packages with clear prices. All include 3 months of the Basic plan.',
+    bajada:
+      'Reference prices so you know where to start. Every project is quoted for what your business needs, and all include 3 months of the Basic plan.',
+    irCotizar: 'Not sure which one? Build your quote ↓',
     fundador: 'Founder spot',
     fundadorTexto: 'Special price for my first 3 clients.',
     planMensual: 'Monthly plan',
@@ -194,8 +215,24 @@ const en: typeof es = {
     plazo: 'Timeline: ',
     cotizar: 'Get a quote',
     loQuiero: 'I want it',
-    mensajeCotizar: "Hi, I'd like a quote for a custom solution for my business",
     mensajePaquete: (n) => `Hi, I'm interested in the ${n} package`,
+  },
+  cotizar: {
+    etiqueta: 'Quote',
+    titulo: 'Build your quote',
+    bajada: "Answer four questions and your message is ready for WhatsApp. I'll reply with a price based on what you need.",
+    nombre: 'Your business name (optional)',
+    pasos: [
+      { titulo: 'What kind of business?', etiqueta: 'Business', varios: false, opciones: ['Café or restaurant', 'Shop', 'Beauty or wellness', 'Professional services', 'Other'] },
+      { titulo: 'What do you need?', etiqueta: 'I need', varios: true, opciones: ['Digital menu', 'WhatsApp orders', 'Bookings', 'Online store', 'Show my services', "I'm not sure yet"] },
+      { titulo: 'What do you have today?', etiqueta: 'I have', varios: true, opciones: ['Instagram', 'Logo', 'Photos', 'Own domain', 'Nothing yet'] },
+      { titulo: 'When do you need it?', etiqueta: 'When', varios: false, opciones: ['As soon as possible', 'This month', 'No rush'] },
+    ],
+    varios: 'You can pick several',
+    resumen: 'Your message',
+    progreso: (n, total) => `${n} of ${total} answered`,
+    saludo: (nombre) => `Hi, I'd like a quote for a website for my business${nombre ? ` (${nombre})` : ''}.`,
+    enviar: 'Send via WhatsApp',
   },
   proceso: {
     etiqueta: 'How I work',
