@@ -11,6 +11,8 @@ const CADA = 7000;
 export function Vitrina() {
   const [activo, setActivo] = useState(0);
   const [pausa, setPausa] = useState(false);
+  // Solo se montan las capturas ya vistas y la siguiente: así el inicio no descarga las 6 de golpe.
+  const [vistas, setVistas] = useState<number[]>([0]);
   const caja = useRef<HTMLDivElement>(null);
   const { idioma, t, r } = useIdioma();
   const conVitrina = traducir(proyectos, idioma, proyectosEn).filter((p) => p.vitrina);
@@ -22,7 +24,10 @@ export function Vitrina() {
     return () => window.clearInterval(id);
   }, [pausa, conVitrina.length]);
 
+  useEffect(() => setVistas((v) => (v.includes(activo) ? v : [...v, activo])), [activo]);
+
   if (conVitrina.length === 0) return null;
+  const montada = (i: number) => i === activo || vistas.includes(i) || i === (activo + 1) % conVitrina.length;
   const actual = conVitrina[activo];
 
   function inclinar(e: PointerEvent<HTMLDivElement>) {
@@ -60,7 +65,7 @@ export function Vitrina() {
             <span className="vitrina__url">{actual.url.replace('https://', '')}</span>
           </span>
           <span className="vitrina__pantalla">
-            {conVitrina.map((p, i) => (
+            {conVitrina.map((p, i) => montada(i) && (
               <img
                 key={p.slug}
                 src={p.vitrina!.escritorio}
@@ -78,14 +83,14 @@ export function Vitrina() {
           aria-hidden="true"
         >
           <span className="vitrina__pantalla">
-            {conVitrina.map((p, i) => (
+            {conVitrina.map((p, i) => montada(i) && (
               <img
                 key={p.slug}
                 src={p.vitrina!.movil}
                 alt=""
                 className={i === activo ? 'activa' : ''}
                 decoding="async"
-                loading={i === 0 ? 'eager' : 'lazy'}
+
               />
             ))}
           </span>

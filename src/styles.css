@@ -1,3 +1,26 @@
+/* Fuentes servidas desde el propio sitio (subconjunto latino de Google Fonts, licencia OFL). */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(/fonts/inter.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts/jetbrains-mono-500.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/space-grotesk-700.woff2) format('woff2');
+}
+
 /* Tokens de marca KuroDev (marca/README.md) */
 :root {
   --kuro: #0b0b0b;
@@ -1161,7 +1184,7 @@ p {
   display: grid;
   place-items: center;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
-  transition: transform 0.15s ease;
+  transition: opacity 0.3s, transform 0.3s;
 }
 .whatsapp-flotante:hover {
   transform: scale(1.06);
@@ -1676,4 +1699,17 @@ body {
   .cotizador__resumen {
     position: static;
   }
+}
+
+.caso__portada img,
+.caso__galeria img {
+  width: 100%;
+  height: auto;
+}
+
+/* El botón flotante se esconde mientras el cotizador o el contacto están en pantalla (ya tienen su propio botón). */
+.whatsapp-flotante--oculto {
+  opacity: 0;
+  transform: scale(0.6);
+  pointer-events: none;
 }

@@ -97,3 +97,14 @@ test('cotizador: arma el mensaje y cada pregunta tiene las mismas opciones en in
   expect(html).toContain('Build your quote');
   expect(html).toContain('href="/en#cotizar"');
 });
+
+test('las medidas declaradas de cada captura coinciden con el archivo', async () => {
+  const { readFileSync } = await import('node:fs');
+  const { medidas } = await import('../pages/Caso');
+  for (const c of proyectos.flatMap((p) => p.capturas)) {
+    const b = readFileSync('public' + c.src);
+    // Cabecera WebP VP8X: ancho y alto en 3 bytes cada uno, menos 1.
+    expect(b.toString('ascii', 12, 16)).toBe('VP8X');
+    expect({ width: 1 + b.readUIntLE(24, 3), height: 1 + b.readUIntLE(27, 3) }).toEqual(medidas(c.src));
+  }
+});

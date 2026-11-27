@@ -51,7 +51,7 @@ export const proyectos: Proyecto[] = [
     capturas: [
       { src: '/capturas/cafe-cahve-escritorio.webp', alt: 'Inicio del sitio de Café Cahve en escritorio' },
       { src: '/capturas/cafe-cahve-movil.webp', alt: 'Inicio del sitio de Café Cahve en celular' },
-      { src: '/capturas/cafe-cahve-carta.webp', alt: 'Carta de mesa de Café Cahve abierta desde el QR' },
+      { src: '/capturas/cafe-cahve-carta-movil.webp', alt: 'Carta de mesa de Café Cahve abierta desde el QR' },
     ],
   },
   {
@@ -137,7 +137,7 @@ export const proyectosEn: Partial<Proyecto>[] = [
     capturas: [
       { src: '/capturas/cafe-cahve-escritorio.webp', alt: 'Café Cahve home page on desktop' },
       { src: '/capturas/cafe-cahve-movil.webp', alt: 'Café Cahve home page on a phone' },
-      { src: '/capturas/cafe-cahve-carta.webp', alt: 'Café Cahve table menu opened from the QR code' },
+      { src: '/capturas/cafe-cahve-carta-movil.webp', alt: 'Café Cahve table menu opened from the QR code' },
     ],
   },
   {

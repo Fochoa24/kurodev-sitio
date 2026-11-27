@@ -1,6 +1,6 @@
 import { StrictMode } from 'react';
 import { renderToString } from 'react-dom/server';
-import { StaticRouter } from 'react-router-dom/server';
+import { StaticRouter } from 'react-router-dom';
 import App from './App';
 import { SeoContext, headHtml, type DatosSeo } from './components/Seo';
 import { proyectos } from './data/proyectos';

@@ -5,6 +5,9 @@ import { traducir, useIdioma } from '../lib/idioma';
 import { Seo } from '../components/Seo';
 import { NoEncontrado } from './NoEncontrado';
 
+// Capturas de escritorio 1440×900 y de celular 780×1688 (las que terminan en -movil.webp).
+export const medidas = (src: string) => (src.endsWith('-movil.webp') ? { width: 780, height: 1688 } : { width: 1440, height: 900 });
+
 export function Caso() {
   const { slug } = useParams();
   const { idioma, t: tt, r } = useIdioma();
@@ -42,7 +45,7 @@ export function Caso() {
         {demo && <p className="aviso-demo">{t.avisoDemo}</p>}
 
         <figure className="caso__portada">
-          <img src={principal.src} alt={principal.alt} width={1440} height={900} />
+          <img src={principal.src} alt={principal.alt} {...medidas(principal.src)} />
         </figure>
 
         <div className="caso__bloques">
@@ -66,7 +69,7 @@ export function Caso() {
           <div className="caso__galeria">
             {resto.map((c) => (
               <figure key={c.src}>
-                <img src={c.src} alt={c.alt} loading="lazy" />
+                <img src={c.src} alt={c.alt} {...medidas(c.src)} loading="lazy" />
               </figure>
             ))}
           </div>
