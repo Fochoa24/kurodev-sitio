@@ -24,6 +24,39 @@ export interface Proyecto {
 
 export const proyectos: Proyecto[] = [
   {
+    // Cliente real. Datos verificados en marca/videos/caso-wafersa/assets/datos-verificados.md;
+    // los dueños aprobaron aparecer como caso. Sin nombres, teléfonos ni dirección.
+    slug: 'wafersa',
+    vitrina: {
+      escritorio: '/vitrina/wafersa-largo-escritorio.webp',
+      movil: '/vitrina/wafersa-largo-movil.webp',
+    },
+    nombre: 'Wafersa',
+    rubro: 'Vinos, licores y regalos corporativos',
+    estado: 'cliente',
+    paquete: 'A medida',
+    url: 'https://www.wafersa.cl',
+    resumen: 'Tienda online con 852 productos, pago con tarjeta y un armador de regalos para empresas.',
+    problema:
+      'Su web mostraba el catálogo en PDF y todo se compraba pidiendo una cotización. Querían que el sitio fuera su principal punto de venta, para personas y para empresas.',
+    solucion: [
+      'Tienda con 852 productos, cada uno con su precio y su ficha.',
+      'Carrito con despacho estimado y pago con tarjeta en línea.',
+      '“Arma tu regalo”: cuatro decisiones y el sommelier prepara una propuesta para la empresa.',
+      'Guía de maridaje, versión en inglés y verificación de edad al entrar.',
+      'En su dominio propio, www.wafersa.cl, en tres semanas.',
+    ],
+    portada: {
+      src: '/capturas/wafersa-inicio.webp',
+      alt: 'Portada de la tienda de Wafersa en escritorio',
+    },
+    capturas: [
+      { src: '/capturas/wafersa-inicio.webp', alt: 'Portada de Wafersa con sus cajas de regalo premium' },
+      { src: '/capturas/wafersa-regalo.webp', alt: 'Arma tu regalo: el armador de regalos corporativos de Wafersa' },
+      { src: '/capturas/wafersa-inicio-movil.webp', alt: 'Portada de Wafersa en celular' },
+    ],
+  },
+  {
     slug: 'cafe-cahve',
     vitrina: {
       escritorio: '/vitrina/cafe-cahve-largo-escritorio.webp',
@@ -120,6 +153,26 @@ export const proyectos: Proyecto[] = [
 
 // Inglés, en el mismo orden que `proyectos`. Solo hechos que ya están arriba.
 export const proyectosEn: Partial<Proyecto>[] = [
+  {
+    rubro: 'Wine, spirits and corporate gifts',
+    paquete: 'Custom',
+    resumen: 'An online store with 852 products, card payments and a gift builder for companies.',
+    problema:
+      'Its website showed the catalog as a PDF and every purchase started with a quote request. They wanted the site to be their main point of sale, for individuals and for companies.',
+    solucion: [
+      'A store with 852 products, each with its price and its own page.',
+      'A cart with estimated delivery and online card payments.',
+      '“Build your gift”: four choices and the sommelier prepares a proposal for the company.',
+      'A food pairing guide, an English version and an age check on entry.',
+      'On its own domain, www.wafersa.cl, in three weeks.',
+    ],
+    portada: { src: '/capturas/wafersa-inicio.webp', alt: 'Home page of the Wafersa store on desktop' },
+    capturas: [
+      { src: '/capturas/wafersa-inicio.webp', alt: 'Wafersa home page with its premium gift boxes' },
+      { src: '/capturas/wafersa-regalo.webp', alt: 'Build your gift: the Wafersa corporate gift builder' },
+      { src: '/capturas/wafersa-inicio-movil.webp', alt: 'Wafersa home page on a phone' },
+    ],
+  },
   {
     rubro: 'Specialty coffee shop',
     paquete: 'Digital Menu',
