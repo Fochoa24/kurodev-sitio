@@ -239,6 +239,104 @@ export const guias: Guia[] = [
       },
     ],
   },
+  {
+    slug: 'paginas-web-para-negocios',
+    titulo: 'Páginas web para negocios en Chile · KuroDev',
+    descripcion:
+      'Páginas web para negocios y emprendimientos en Chile: precios publicados, borrador antes de cobrar y 3 meses de mantención incluidos. Elige tu paquete.',
+    h1: 'Páginas web para negocios en Chile',
+    intro:
+      'Si tu negocio no está en Google, los clientes que te buscan terminan en la competencia. Hago páginas web rápidas, claras y pensadas para el celular, con los precios a la vista y un borrador para que lo veas antes de pagar.',
+    puntos: [
+      'Precios publicados, sin cotizaciones misteriosas',
+      'Borrador antes de cobrar',
+      '3 meses de mantención incluidos',
+      'Opción sin pago inicial, con permanencia mínima de 12 meses',
+      'Hecha para el celular y para aparecer en Google',
+    ],
+    paquete: 'todos',
+    ejemplo: 'cafe-cahve',
+    faq: [
+      {
+        p: '¿Para qué tipo de negocio sirve?',
+        r: 'Para negocios locales y emprendimientos: restaurantes, cafeterías, peluquerías, tatuadores, manicuristas, tiendas y servicios en general.',
+      },
+      {
+        p: '¿Qué necesito para empezar?',
+        r: 'Solo escribirme por WhatsApp y contarme de tu negocio. Con eso preparo un borrador para que lo veas antes de pagar.',
+      },
+      {
+        p: '¿Cuánto demora tener la página lista?',
+        r: 'Depende del paquete: entre 5 y 15 días hábiles según lo que incluya. Mira el detalle de cada uno más abajo.',
+      },
+      {
+        p: '¿La página va a aparecer en Google?',
+        r: 'La dejo preparada para buscadores, pero ningún sitio puede garantizar una posición. El posicionamiento se construye con el tiempo.',
+      },
+    ],
+  },
+  {
+    slug: 'pagina-web-para-negocio-local',
+    titulo: 'Página web para negocio local en Chile · KuroDev',
+    descripcion:
+      'Una página web para tu negocio local: horarios, mapa, WhatsApp y tus servicios en un sitio rápido que aparece cuando te buscan cerca. Borrador antes de cobrar.',
+    h1: 'Página web para tu negocio local',
+    intro:
+      'Cuando alguien busca algo cerca de su casa, abre el celular y elige entre lo que encuentra. Una página propia con tus horarios, tu ubicación y un botón de WhatsApp hace que te encuentren y te escriban en vez de irse a otro lado.',
+    puntos: [
+      'Horarios, mapa y contacto a la vista',
+      'Botón de WhatsApp para que te escriban directo',
+      'Tus servicios y fotos en un solo lugar',
+      'Carga rápida en el celular',
+      'Preparada para buscadores',
+    ],
+    paquete: 'vitrina',
+    faq: [
+      {
+        p: '¿Para qué sirve si ya tengo Instagram?',
+        r: 'Instagram muestra tu día a día; la página es tuya, no depende de un algoritmo y aparece cuando alguien te busca en Google.',
+      },
+      {
+        p: '¿Puedo pedir cambios después?',
+        r: 'Sí. Los primeros 3 meses de mantención van incluidos y después hay planes mensuales opcionales.',
+      },
+      {
+        p: '¿Necesito tener dominio propio?',
+        r: 'No hace falta tenerlo antes: el plan de mantención incluye hosting, SSL y dominio.',
+      },
+    ],
+  },
+  {
+    slug: 'diseno-web-para-pymes-chile',
+    titulo: 'Diseño web para pymes en Chile · KuroDev',
+    descripcion:
+      'Diseño web para pymes en Chile: sitios a medida, con carta, reservas o página de ventas según lo que necesites. Precios claros y borrador antes de cobrar.',
+    h1: 'Diseño web para pymes en Chile',
+    intro:
+      'Una pyme necesita una web que trabaje por ella: que explique qué haces, genere confianza y facilite que te contacten. Diseño cada sitio según tu negocio, sin plantillas repetidas, y lo dejo listo para que lo administres con calma.',
+    puntos: [
+      'Diseño propio, no una plantilla genérica',
+      'Funciones según tu negocio: carta, reservas o ventas',
+      'Código propio, rápido y fácil de mantener',
+      'Borrador antes de cobrar',
+      'Soporte y mantención con plan mensual opcional',
+    ],
+    paquete: 'todos',
+    faq: [
+      {
+        p: '¿En qué se diferencia de armar la web yo mismo?',
+        r: 'En el tiempo y el resultado: tú te dedicas a tu negocio y yo me encargo del diseño, la carga rápida y la parte técnica.',
+      },
+      {
+        p: '¿Puedo agregar funciones más adelante?',
+        r: 'Sí, el sitio puede crecer. Empezamos con lo esencial y sumamos reservas, carta o ventas cuando lo necesites.',
+      },
+      {
+        p: '¿Cómo se paga?',
+        r: 'Un pago inicial por la página y, si quieres, un plan mensual de mantención. También hay una opción sin pago inicial con permanencia mínima de 12 meses.',
+      },
+    ],
+  },
 ];
 
 // Inglés, en el mismo orden que `guias`. Slug, paquete y ejemplo se toman de arriba.
@@ -446,6 +544,97 @@ export const guiasEn: Partial<Guia>[] = [
       {
         p: 'Is maintenance included?',
         r: 'The first 3 months of maintenance are included; after that there are optional monthly plans.',
+      },
+    ],
+  },
+  {
+    titulo: 'Websites for businesses in Chile · KuroDev',
+    descripcion:
+      'Websites for businesses and small ventures in Chile: published prices, a draft before you pay and 3 months of maintenance included. Pick your package.',
+    h1: 'Websites for businesses in Chile',
+    intro:
+      'If your business is not on Google, customers who look for you end up with your competition. I build fast, clear, mobile-first websites with prices in plain sight and a draft you can see before you pay.',
+    puntos: [
+      'Published prices, no mystery quotes',
+      'Draft before charging',
+      '3 months of maintenance included',
+      'No-upfront-payment option, with a 12-month minimum term',
+      'Built for mobile and for showing up on Google',
+    ],
+    faq: [
+      {
+        p: 'What kind of business is it for?',
+        r: 'Local businesses and small ventures: restaurants, cafés, hair salons, tattoo artists, nail artists, shops and services in general.',
+      },
+      {
+        p: 'What do I need to get started?',
+        r: 'Just message me on WhatsApp and tell me about your business. I prepare a draft so you can see it before paying.',
+      },
+      {
+        p: 'How long until the site is ready?',
+        r: 'It depends on the package: 5 to 15 business days depending on what it includes. See the details of each one below.',
+      },
+      {
+        p: 'Will the site show up on Google?',
+        r: 'I leave it ready for search engines, but no site can guarantee a ranking. Ranking is built over time.',
+      },
+    ],
+  },
+  {
+    titulo: 'Website for a local business in Chile · KuroDev',
+    descripcion:
+      'A website for your local business: hours, map, WhatsApp and your services on a fast site that shows up when people search nearby. Draft before you pay.',
+    h1: 'A website for your local business',
+    intro:
+      'When someone looks for something near home, they open their phone and pick from what they find. A site of your own with your hours, your location and a WhatsApp button gets you found and contacted instead of lost to someone else.',
+    puntos: [
+      'Hours, map and contact in plain sight',
+      'WhatsApp button so people message you directly',
+      'Your services and photos in one place',
+      'Fast loading on mobile',
+      'Ready for search engines',
+    ],
+    faq: [
+      {
+        p: 'What is it for if I already have Instagram?',
+        r: 'Instagram shows your day to day; the website is yours, does not depend on an algorithm and shows up when people search on Google.',
+      },
+      {
+        p: 'Can I ask for changes later?',
+        r: 'Yes. The first 3 months of maintenance are included and after that there are optional monthly plans.',
+      },
+      {
+        p: 'Do I need my own domain?',
+        r: 'You do not need one beforehand: the maintenance plan includes hosting, SSL and domain.',
+      },
+    ],
+  },
+  {
+    titulo: 'Web design for small businesses in Chile · KuroDev',
+    descripcion:
+      'Web design for small businesses in Chile: custom sites with a menu, bookings or a sales page depending on what you need. Clear prices and a draft before you pay.',
+    h1: 'Web design for small businesses in Chile',
+    intro:
+      'A small business needs a site that works for it: explaining what you do, building trust and making it easy to get in touch. I design each site around your business, with no repeated templates, and leave it ready for you to manage calmly.',
+    puntos: [
+      'Original design, not a generic template',
+      'Features that fit your business: menu, bookings or sales',
+      'Custom code, fast and easy to maintain',
+      'Draft before charging',
+      'Support and maintenance with an optional monthly plan',
+    ],
+    faq: [
+      {
+        p: 'How is this different from building the site myself?',
+        r: 'Time and result: you focus on your business and I take care of the design, fast loading and the technical side.',
+      },
+      {
+        p: 'Can I add features later?',
+        r: 'Yes, the site can grow. We start with the essentials and add bookings, a menu or sales when you need them.',
+      },
+      {
+        p: 'How does payment work?',
+        r: 'One upfront payment for the site and, if you want, an optional monthly maintenance plan. There is also a no-upfront-payment option with a 12-month minimum term.',
       },
     ],
   },

@@ -10,6 +10,8 @@ import { Servicios } from '../components/Servicios';
 import { TarjetaPaquete } from '../components/TarjetaPaquete';
 import { NoEncontrado } from './NoEncontrado';
 
+const principal = 'paginas-web-para-negocios';
+
 export function Guia() {
   const { slug } = useParams();
   const { idioma, t: tt, r } = useIdioma();
@@ -86,6 +88,11 @@ export function Guia() {
 
       <div className="contenedor">
         <div className="caso__acciones guia__cierre">
+          {guia.slug !== principal && (
+            <Link className="boton boton--borde" to={r(`/servicios/${principal}`)}>
+              {t.todas}
+            </Link>
+          )}
           {ejemplo && (
             <Link className="boton boton--borde" to={r(`/proyectos/${ejemplo.slug}`)}>
               {t.verEjemplo(ejemplo.nombre)}

@@ -31,6 +31,8 @@ describe('guías SEO', () => {
     });
     expect(render('/en/servicios/carta-digital-qr').html).toContain('From $299,990 CLP');
     expect(render('/servicios/cuanto-cuesta-una-pagina-web-en-chile').html).toContain('Desde $149.990');
+    expect(render('/servicios/paginas-web-para-negocios').head).toContain('<title>Páginas web para negocios en Chile');
+    expect(render('/servicios/pagina-web-para-negocio-local').html).toContain('/servicios/paginas-web-para-negocios');
   });
 
   test('un slug inexistente cae en 404', () => {

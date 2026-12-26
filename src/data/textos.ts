@@ -133,6 +133,9 @@ const es = {
       'Web para peluquerías',
       'Web para tatuadores',
       'Web para manicuristas',
+      'Páginas web para negocios',
+      'Web para negocio local',
+      'Diseño web para pymes',
     ],
   },
   guia: {
@@ -142,6 +145,7 @@ const es = {
     verEjemplo: (n: string) => `Ver el proyecto ${n}`,
     faq: 'Preguntas frecuentes',
     cta: 'Pedir mi borrador',
+    todas: 'Ver todas las páginas web para negocios →',
     mensaje: (h: string) => `Hola, vi la página "${h}" y quiero una para mi negocio`,
   },
   caso: {
@@ -289,6 +293,9 @@ const en: typeof es = {
       'Websites for hair salons',
       'Websites for tattoo artists',
       'Websites for nail artists',
+      'Websites for businesses',
+      'Website for a local business',
+      'Web design for small businesses',
     ],
   },
   guia: {
@@ -298,6 +305,7 @@ const en: typeof es = {
     verEjemplo: (n) => `See the ${n} project`,
     faq: 'Frequently asked questions',
     cta: 'Ask for my draft',
+    todas: 'See all websites for businesses →',
     mensaje: (h) => `Hi, I saw the page "${h}" and I want one for my business`,
   },
   caso: {
