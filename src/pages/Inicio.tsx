@@ -22,6 +22,9 @@ const jsonLdBase = {
   telephone: '+' + contacto.whatsapp,
   sameAs: [contacto.instagram],
   priceRange: '$$',
+  areaServed: { '@type': 'Country', name: 'Chile' },
+  knowsLanguage: ['es', 'en'],
+  serviceType: ['Diseño de páginas web', 'Carta digital con QR', 'Páginas web para restaurantes y cafeterías'],
 };
 
 export function Inicio() {

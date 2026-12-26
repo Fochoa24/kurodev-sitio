@@ -60,8 +60,8 @@ describe('SSR en inglés', () => {
     expect(html).toContain('href="/en/proyectos/piu-pizza"');
     expect(html).not.toMatch(/Escríbeme|Cotización|Desde \$|Ver caso|Lo quiero|Volver a proyectos/);
     expect(html).not.toMatch(/NaN|undefined|null/);
-    expect(head).toContain('<link rel="canonical" href="https://kurodev-seven.vercel.app/en" />');
-    expect(head).toContain('hreflang="es" href="https://kurodev-seven.vercel.app/"');
+    expect(head).toContain('<link rel="canonical" href="https://kurodev.cl/en" />');
+    expect(head).toContain('hreflang="es" href="https://kurodev.cl/"');
     expect(head).toContain('en_US');
     expect(head).toContain('og-image-en.png');
   });
@@ -74,7 +74,7 @@ describe('SSR en inglés', () => {
   test('español sigue igual y apunta a su versión en inglés', () => {
     const { head, lang } = render('/');
     expect(lang).toBe('es-CL');
-    expect(head).toContain('hreflang="en" href="https://kurodev-seven.vercel.app/en"');
+    expect(head).toContain('hreflang="en" href="https://kurodev.cl/en"');
   });
 });
 

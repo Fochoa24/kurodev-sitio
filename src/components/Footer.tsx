@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { contacto } from '../data/contacto';
+import { guias } from '../data/guias';
 import { useIdioma } from '../lib/idioma';
 import { Logo } from './Logo';
 
@@ -14,6 +15,11 @@ export function Footer() {
         <nav aria-label={t.footer.nav}>
           <a href={r('/#proyectos')}>{t.header.enlaces[0]}</a>
           <a href={r('/#servicios')}>{t.header.enlaces[1]}</a>
+          {guias.map((g, i) => (
+            <Link key={g.slug} to={r(`/servicios/${g.slug}`)}>
+              {t.footer.guias[i]}
+            </Link>
+          ))}
           <a href={contacto.instagram} target="_blank" rel="noopener">
             Instagram
           </a>

@@ -1713,3 +1713,51 @@ body {
   transform: scale(0.6);
   pointer-events: none;
 }
+
+/* Guías SEO (/servicios/:slug) */
+.guia__oferta {
+  grid-template-columns: minmax(0, 420px);
+  margin-top: 8px;
+}
+.guia__pregunta {
+  display: grid;
+  gap: 8px;
+}
+.guia .caso__bloque {
+  gap: 20px;
+}
+.guia .guia__pregunta h2 {
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+.guia__cierre {
+  margin-top: 56px;
+  padding-top: 32px;
+  border-top: 1px solid var(--borde);
+}
+.guia__cierre .boton--borde {
+  border-color: #555550;
+}
+.guia__cierre .boton--borde:hover {
+  border-color: var(--blanco);
+}
+@media (max-width: 480px) {
+  .guia__cierre .boton {
+    width: 100%;
+  }
+}
+
+/* El anillo de foco sigue la forma del botón (el global usa 4px). */
+.boton:focus-visible {
+  border-radius: 999px;
+}
+
+/* Footer: logo y © arriba, enlaces en su propia fila con área de toque suficiente. */
+.footer nav {
+  order: 3;
+  flex-basis: 100%;
+  gap: 4px 18px;
+}
+.footer nav a {
+  padding: 6px 0;
+}

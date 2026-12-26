@@ -5,6 +5,7 @@ import { BotonWhatsApp } from './components/BotonWhatsApp';
 import { AvisoIdioma } from './components/AvisoIdioma';
 import { Inicio } from './pages/Inicio';
 import { Caso } from './pages/Caso';
+import { Guia } from './pages/Guia';
 import { NoEncontrado } from './pages/NoEncontrado';
 import { ScrollAlCambiar } from './components/ScrollAlCambiar';
 import { useIdioma } from './lib/idioma';
@@ -24,7 +25,9 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Inicio />} />
           <Route path="/proyectos/:slug" element={<Caso />} />
+          <Route path="/servicios/:slug" element={<Guia />} />
           <Route path="/en" element={<Inicio />} />
+          <Route path="/en/servicios/:slug" element={<Guia />} />
           <Route path="/en/proyectos/:slug" element={<Caso />} />
           <Route path="*" element={<NoEncontrado />} />
         </Routes>
