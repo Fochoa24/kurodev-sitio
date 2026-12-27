@@ -136,6 +136,8 @@ const es = {
       'Páginas web para negocios',
       'Web para negocio local',
       'Diseño web para pymes',
+      'Cómo hacer una carta digital',
+      'Cómo crear una página web',
     ],
   },
   guia: {
@@ -296,6 +298,8 @@ const en: typeof es = {
       'Websites for businesses',
       'Website for a local business',
       'Web design for small businesses',
+      'How to make a digital menu',
+      'How to create a website',
     ],
   },
   guia: {

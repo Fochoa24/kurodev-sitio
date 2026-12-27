@@ -337,6 +337,93 @@ export const guias: Guia[] = [
       },
     ],
   },
+  {
+    slug: 'como-hacer-una-carta-digital-con-qr',
+    titulo: 'Cómo hacer una carta digital con QR, paso a paso · KuroDev',
+    descripcion:
+      'Cómo hacer una carta digital con código QR para tu restaurante o cafetería: qué necesitas, qué debe incluir y cuánto demora. Guía clara y sin tecnicismos.',
+    h1: 'Cómo hacer una carta digital con QR para tu local',
+    intro:
+      'Una carta digital con QR se arma con tres piezas: una página con tu carta, un código QR que apunta a ella y un lugar donde el cliente lo escanee. Esta guía explica cada paso y qué conviene evitar.',
+    puntos: [
+      'Una carta que tú mismo actualizas',
+      'QR listo para imprimir',
+      'Pedidos por WhatsApp',
+      'Carga rápida en el celular',
+      'Página propia con horario y mapa',
+    ],
+    paquete: 'carta-digital',
+    ejemplo: 'cafe-cahve',
+    faq: [
+      {
+        p: '¿Qué necesito para tener una carta digital con QR?',
+        r: 'Tres cosas: tu carta con los precios al día, una página donde publicarla y un código QR que apunte a esa página. El QR es solo la puerta de entrada; lo importante es que la página cargue rápido en el celular.',
+      },
+      {
+        p: '¿Cómo se hace el código QR?',
+        r: 'Se genera a partir de la dirección (URL) de tu carta. Conviene que apunte a una dirección propia y estable, así puedes cambiar la carta sin volver a imprimir el QR.',
+      },
+      {
+        p: '¿Es mejor un PDF o una página web?',
+        r: 'Una página web suele funcionar mejor: se adapta a la pantalla del celular, se actualiza sin reenviar archivos y puede aparecer en Google. El PDF es más rápido de armar, pero obliga a hacer zoom y a descargar un archivo.',
+      },
+      {
+        p: '¿Qué debe tener una buena carta digital?',
+        r: 'Nombres y precios claros, categorías fáciles de recorrer, fotos solo donde ayudan y un botón para pedir o escribirte por WhatsApp. Si un precio cambia, debes poder actualizarlo en minutos.',
+      },
+      {
+        p: '¿Dónde pongo el QR?',
+        r: 'En las mesas, en la barra o la entrada, en la vitrina y en tus redes. Imprímelo con buen contraste y de un tamaño que se escanee fácil desde el celular.',
+      },
+      {
+        p: '¿Cuánto cuesta y cuánto demora?',
+        r: 'Depende del paquete: mira los precios más abajo. Con el paquete Carta Digital el plazo es de 10 a 15 días hábiles y te muestro un borrador antes de cobrar.',
+      },
+    ],
+  },
+  {
+    slug: 'como-crear-una-pagina-web-para-mi-negocio',
+    titulo: 'Cómo crear una página web para tu negocio · KuroDev',
+    descripcion:
+      'Cómo crear la página web de tu negocio en Chile: qué necesitas, si hacerla tú o encargarla, qué incluir y cómo ayudar a que te encuentren en Google.',
+    h1: 'Cómo crear una página web para tu negocio',
+    intro:
+      'Crear la web de tu negocio no es complicado si sabes qué necesitas. Estos son los pasos básicos, las opciones que tienes y qué conviene incluir desde el primer día.',
+    puntos: [
+      'Borrador para que lo veas antes de pagar',
+      'Precios publicados, sin cotizaciones misteriosas',
+      'Hecha para el celular',
+      'Preparada para aparecer en Google',
+      '3 meses de mantención incluidos',
+    ],
+    paquete: 'todos',
+    faq: [
+      {
+        p: '¿Qué necesito para crear una página web?',
+        r: 'Un dominio (por ejemplo tunegocio.cl), un hosting donde publicarla, el contenido (qué ofreces, fotos, horarios y contacto) y un diseño que se vea bien en el celular.',
+      },
+      {
+        p: '¿La hago yo o la encargo?',
+        r: 'Si tienes tiempo y te gusta aprender, un constructor sirve para empezar. Si prefieres dedicarte a tu negocio y que quede profesional y rápida, conviene encargarla. En ambos casos lo importante es que esté pensada para el celular.',
+      },
+      {
+        p: '¿Qué debe tener la web de un negocio local?',
+        r: 'Qué haces y para quién, tus servicios o productos, fotos reales, horarios, ubicación y un botón claro para contactarte, por ejemplo por WhatsApp.',
+      },
+      {
+        p: '¿Cómo hago para que me encuentren en Google?',
+        r: 'Usa en la página las palabras con las que te buscan tus clientes, deja tus datos de contacto claros y cuida que cargue rápido. Los resultados llegan con el tiempo y no se pueden garantizar.',
+      },
+      {
+        p: '¿Necesito tener redes sociales además de la web?',
+        r: 'No es obligatorio, pero se complementan: Instagram muestra tu día a día y la web reúne la información que genera confianza y aparece cuando te buscan.',
+      },
+      {
+        p: '¿Cuánto cuesta una página web?',
+        r: 'Depende de lo que necesites. Mis precios están publicados más abajo y puedes ver un borrador antes de pagar.',
+      },
+    ],
+  },
 ];
 
 // Inglés, en el mismo orden que `guias`. Slug, paquete y ejemplo se toman de arriba.
@@ -635,6 +722,88 @@ export const guiasEn: Partial<Guia>[] = [
       {
         p: 'How does payment work?',
         r: 'One upfront payment for the site and, if you want, an optional monthly maintenance plan. There is also a no-upfront-payment option with a 12-month minimum term.',
+      },
+    ],
+  },
+  {
+    titulo: 'How to make a digital QR menu, step by step · KuroDev',
+    descripcion:
+      'How to make a digital menu with a QR code for your restaurant or café: what you need, what it should include and how long it takes. A clear guide without jargon.',
+    h1: 'How to make a digital QR menu for your venue',
+    intro:
+      'A digital QR menu has three pieces: a page with your menu, a QR code that points to it and a place where customers scan it. This guide explains each step and what to avoid.',
+    puntos: [
+      'A menu you update yourself',
+      'QR code ready to print',
+      'Orders via WhatsApp',
+      'Fast loading on mobile',
+      'Your own page with hours and map',
+    ],
+    faq: [
+      {
+        p: 'What do I need to have a digital QR menu?',
+        r: 'Three things: your menu with up-to-date prices, a page to publish it on and a QR code that points to that page. The QR is just the front door; what matters is that the page loads fast on a phone.',
+      },
+      {
+        p: 'How is the QR code made?',
+        r: 'It is generated from the address (URL) of your menu. It is best to point it to your own stable address, so you can change the menu without reprinting the QR.',
+      },
+      {
+        p: 'Is a PDF or a web page better?',
+        r: 'A web page usually works better: it fits the phone screen, updates without resending files and can show up on Google. A PDF is quicker to make, but it forces people to zoom and download a file.',
+      },
+      {
+        p: 'What should a good digital menu have?',
+        r: 'Clear names and prices, categories that are easy to browse, photos only where they help and a button to order or message you on WhatsApp. If a price changes, you should be able to update it in minutes.',
+      },
+      {
+        p: 'Where do I put the QR?',
+        r: 'On the tables, at the counter or entrance, in the window and on your social media. Print it with good contrast and a size that is easy to scan from a phone.',
+      },
+      {
+        p: 'How much does it cost and how long does it take?',
+        r: 'It depends on the package: see the prices below. With the Digital Menu package it takes 10 to 15 business days and I show you a draft before charging.',
+      },
+    ],
+  },
+  {
+    titulo: 'How to create a website for your business · KuroDev',
+    descripcion:
+      'How to create a website for your business in Chile: what you need, whether to build it yourself or hire someone, what to include and how to help people find you on Google.',
+    h1: 'How to create a website for your business',
+    intro:
+      'Creating your business website is not complicated once you know what you need. These are the basic steps, the options you have and what is worth including from day one.',
+    puntos: [
+      'A draft you can see before you pay',
+      'Published prices, no mystery quotes',
+      'Built for mobile',
+      'Ready to show up on Google',
+      '3 months of maintenance included',
+    ],
+    faq: [
+      {
+        p: 'What do I need to create a website?',
+        r: 'A domain (for example yourbusiness.cl), hosting to publish it on, the content (what you offer, photos, hours and contact details) and a design that looks good on a phone.',
+      },
+      {
+        p: 'Should I build it myself or hire someone?',
+        r: 'If you have the time and like learning, a site builder is fine to start. If you would rather focus on your business and have it look professional and fast, hiring is worth it. Either way, make sure it is designed for mobile.',
+      },
+      {
+        p: 'What should a local business website have?',
+        r: 'What you do and who it is for, your services or products, real photos, hours, location and a clear button to contact you, for example on WhatsApp.',
+      },
+      {
+        p: 'How do I get found on Google?',
+        r: 'Use the words your customers search for on the page, keep your contact details clear and make sure it loads fast. Results come over time and cannot be guaranteed.',
+      },
+      {
+        p: 'Do I also need social media?',
+        r: 'It is not required, but they complement each other: Instagram shows your day to day and the website gathers the information that builds trust and shows up when people search for you.',
+      },
+      {
+        p: 'How much does a website cost?',
+        r: 'It depends on what you need. My prices are published below and you can see a draft before paying.',
       },
     ],
   },
